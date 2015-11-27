@@ -1,3 +1,8 @@
 Welcome to the jstest wiki!
+Not dry
 
-Second dry
+```scala
+/// src_inline main source.scala
+```
+
+After the source inline.
