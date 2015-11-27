@@ -5,4 +5,4 @@ Not dry
 /// src_inline main source.scala
 ```
 
-After the source inline.
+After the source inline...
