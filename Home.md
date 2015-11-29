@@ -3,13 +3,19 @@ Not dry
 
 ```scala
 /// src_inlined main source.scala
-  // Added a doc comment here
-  case class Foo(name: String)
+  // commit 1
+  case class Foo(name: String) {
+    override def toString = name
+  }
+  
 /// end_src_inlined
 
 /// src_inlined main source.scala
-  // Added a doc comment here
-  case class Foo(name: String)
+  // commit 1
+  case class Foo(name: String) {
+    override def toString = name
+  }
+  
 /// end_src_inlined
 ```
 
