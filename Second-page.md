@@ -2,7 +2,7 @@ Second page.
 
 ```scala
 /// src_inlined main source.scala
-  // commit 10
+  // commit 11
   case class Foo(name: String) {
     override def toString = name
   }
