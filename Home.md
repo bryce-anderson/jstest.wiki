@@ -9,4 +9,4 @@ Not dry
 /// end_src_inlined
 ```
 
-After the source inline...
+After the source inline.
