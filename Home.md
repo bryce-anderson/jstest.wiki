@@ -11,6 +11,8 @@ Not dry
 /// end_src_inlined
 ```
 
+A comment.
+
 
 
 After the source inline...
