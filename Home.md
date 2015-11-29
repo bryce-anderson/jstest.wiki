@@ -3,7 +3,7 @@ Test run
 
 ```scala
 /// src_inlined main source.scala
-  // commit 9
+  // commit 10
   case class Foo(name: String) {
     override def toString = name
   }
@@ -11,7 +11,7 @@ Test run
 /// end_src_inlined
 
 /// src_inlined main source.scala
-  // commit 9
+  // commit 10
   case class Foo(name: String) {
     override def toString = name
   }
