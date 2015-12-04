@@ -1,5 +1,5 @@
 Welcome to the jstest wiki!
-Test run
+Test run again.
 
 ```scala
 /// src_inlined main source.scala
